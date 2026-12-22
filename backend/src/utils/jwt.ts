@@ -17,3 +17,5 @@ export function signToken(payload: TokenPayLoad): string {
 export function verifyToken(token: string): TokenPayLoad & JwtPayload{
     return jwt.verify(token, env.jwtSecret) as TokenPayLoad & JwtPayload; 
 }
+
+

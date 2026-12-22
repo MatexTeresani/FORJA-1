@@ -16,6 +16,8 @@ export const env = {
     nodeEnv: process.env.NODE_ENV ?? 'development', 
     port: Number(process.env.PORT ?? 3000),
     jwtSecret,
-    jwtExpiresIn: process.env.JWT_EXPIRES_IN ?? '1h', 
+    jwtExpiresIn: process.env.JWT_EXPIRES_IN ?? '1h',
+    supabaseUrl: required('SUPABASE_URL'),
+    supabaseSecretKey: required('SUPABASE_SECRET_KEY'),
 }; 
 
